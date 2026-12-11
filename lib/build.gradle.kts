@@ -9,7 +9,7 @@ plugins {
   signing
   id("eu.aylett.conventions") version "0.5.2"
   id("eu.aylett.plugins.version") version "0.5.2"
-  id("org.checkerframework") version "0.6.53"
+  id("org.checkerframework") version "0.6.61"
   id("com.diffplug.spotless") version "7.0.3"
   checkstyle
   id("info.solidsoft.pitest") version "1.15.0"
